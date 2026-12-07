@@ -1,8 +1,12 @@
 # Luxora Commerce
 
-**Timeless Luxury. Delivered Worldwide.**
+**A luxury watch and jewelry store with an AI shopping concierge.**
 
-A complete, front-end luxury e-commerce experience for watches and fine jewelry — storefront, customer account area, a public read-only admin dashboard, and an AI shopping concierge powered by OpenRouter (with an on-device fallback). Built as a static site in vanilla HTML, CSS and JavaScript with no build step; the only server code is one Vercel function for the concierge.
+**[Live demo](https://luxora.xavierninga.com)** · **[Admin demo](https://luxora.xavierninga.com/admin)** (read-only, no password) · **[Case study](https://www.xavierninga.com/work/luxora-commerce.html)**
+
+![Luxora Commerce storefront](https://www.xavierninga.com/assets/img/work/luxora-commerce/cover.webp)
+
+A complete front-end store: storefront, customer account area, a read-only admin dashboard and an AI concierge that recommends real products from the catalogue. It runs on OpenRouter, and falls back to a rule-based engine in the browser, so the chat never breaks in front of a visitor. Built in vanilla HTML, CSS and JavaScript with no build step; the only server code is one Vercel function for the concierge.
 
 This is a portfolio demonstration. Products, brands, prices, reviews, orders and customers are fictional, and no real payments are processed.
 
@@ -53,8 +57,8 @@ Any static host works too — Netlify, Vercel, GitHub Pages, S3, or a plain ngin
 **Running completely free:** set `OPENROUTER_MODEL=openrouter/free`. Free models are rate-limited by OpenRouter (roughly 20 requests/minute and a daily cap that rises once you've bought credits), and free providers may log prompts — fine for a demo store with no personal data.
 
 ### Links to share
-- Storefront: `https://your-project.vercel.app/`
-- Admin demo (no password, read-only): `https://your-project.vercel.app/admin`
+- Storefront: https://luxora.xavierninga.com
+- Admin demo (no password, read-only): https://luxora.xavierninga.com/admin
 
 ---
 
@@ -162,3 +166,7 @@ node tools/flow_test.js    # drives the AI concierge, PDP, full checkout and the
 - The PWA manifest is attached by JavaScript only when the page is served over `http(s)`. Browsers treat a manifest fetched from `file://` as cross-origin and block it, so this keeps the console clean when you open `index.html` directly.
 
 © 2026 Luxora Commerce — portfolio demonstration project.
+
+---
+
+Built by **Xavier Ninga**, web developer. More work at [xavierninga.com](https://www.xavierninga.com).
